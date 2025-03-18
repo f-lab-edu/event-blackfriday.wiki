@@ -1,7 +1,7 @@
 # 목차
-1. [[Git Flow: 현재 사용 중인 전략](https://claude.ai/chat/82d2cf47-9dae-4858-93c2-3fd04d1c6582#1-git-flow-%ED%98%84%EC%9E%AC-%EC%82%AC%EC%9A%A9-%EC%A4%91%EC%9D%B8-%EC%A0%84%EB%9E%B5)](#1-git-flow-현재-사용-중인-전략)
-2. [[GitHub Flow: 대안적 전략](https://claude.ai/chat/82d2cf47-9dae-4858-93c2-3fd04d1c6582#2-github-flow-%EB%8C%80%EC%95%88%EC%A0%81-%EC%A0%84%EB%9E%B5)](#2-github-flow-대안적-전략)
-3. [[결론 및 제안](https://claude.ai/chat/82d2cf47-9dae-4858-93c2-3fd04d1c6582#3-%EA%B2%B0%EB%A1%A0-%EB%B0%8F-%EC%A0%9C%EC%95%88)](#3-결론-및-제안)
+1. [Git Flow: 현재 사용 중인 전략](#1-git-flow-현재-사용-중인-전략)
+2. [GitHub Flow: 대안적 전략](#2-github-flow-대안적-전략)
+3. [결론 및 제안](#3-결론-및-제안)
 
 ## 1. Git Flow: 현재 사용 중인 전략
 
