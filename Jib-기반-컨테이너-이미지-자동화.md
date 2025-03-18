@@ -73,7 +73,7 @@ jib {
 
 ## CI/CD 통합 (예: Github Actions)
 ```yml
-# .github/workflows/deploy.yml (발췌)
+# .github/workflows/deploy.yml
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
