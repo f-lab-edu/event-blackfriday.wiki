@@ -20,6 +20,7 @@
 - [배포 전략 선택](배포-전략-선택)
 - [세션 기반 회원가입 및 로그인](세션-기반-회원가입-및-로그인)
 - [MySQL Closure Table 기반 카테고리 설계](MySQL-Closure-Table-기반-카테고리-설계)
+- [확장 가능한 주문 및 결제ID 생성 전략 - Snowflake 알고리즘 적용](확장-가능한-주문-및-결제ID-생성-전략-Snowflake-알고리즘-적용)
 - [DB 마이그레이션](DB-마이그레이션)
 
 ## 📄 Documentation
