@@ -1,6 +1,8 @@
 ## 세션 기반 회원가입 및 로그인 Redis와 Spring Session을 활용한 구현
 우리 프로젝트에서는 분산 환경에서도 안정적인 인증 시스템이 필요했습니다. Spring Security 프레임워크 대신 Redis와 Spring Session을 활용하여 세션 기반 인증 시스템을 직접 구현했습니다.
 
+<br>
+
 ## 인증 방식 선택: JWT vs 세션
 인증 시스템 설계 시 JWT(JSON Web Token)와 세션 기반 인증 중 선택해야 했습니다.
 
