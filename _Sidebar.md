@@ -19,6 +19,7 @@
 ## 🚀 Deployment
 - [#1 배포 전략 선택](1-배포-전략-선택)
 - [#2 세션 기반 회원가입 및 로그인](2-세션-기반-회원가입-및-로그인)
+- [#3 MySQL Closure Table 기반 카테고리 설계](3-MySQL-Closure-Table-기반-카테고리-설계)
 
 ## 📄 Documentation
 - [API 명세서](API-명세서)
