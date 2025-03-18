@@ -8,7 +8,7 @@
 ## 🔧 Tech Stack
 - [기술 스택 & 선택 이유](기술-스택--선택-이유)
 
-## ⚙️ Architecture & Design
+## ⚙️ Architecture
 - [아키텍처 개요](아키텍처-개요)
 - [ERD](ERD)
 - [유즈케이스](유즈케이스)
