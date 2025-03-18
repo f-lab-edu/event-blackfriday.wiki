@@ -17,7 +17,7 @@
 - [Git Branch 전략](Git-Branch-전략)
 
 ## 🚀 Deployment
-- [#1 배포 전략 선택](#1-배포-전략-선택)
+- [#1 배포 전략 선택](1-배포-전략-선택)
 
 ## 📄 Documentation
 - [API 명세](API-명세)
