@@ -20,7 +20,7 @@
 - [배포 전략 선택](배포-전략-선택)
 - [Jib 기반 컨테이너 이미지 자동화](Jib-기반-컨테이너-이미지-자동화)
 - [세션 기반 회원가입 및 로그인 -  Redis와 Spring Session을 활용한 구현](세션-기반-회원가입-및-로그인-Redis와-Spring-Session을-활용한-구현)
-- [MySQL Closure Table 기반 카테고리 설계](MySQL-Closure-Table-기반-카테고리-설계)
+- [MySQL Closure Table 기반 카테고리 관리](MySQL-Closure-Table-기반-카테고리-관리)
 - [확장 가능한 주문 및 결제ID 생성 전략 - Snowflake 알고리즘 적용](확장-가능한-주문-및-결제ID-생성-전략-Snowflake-알고리즘-적용)
 - [DB 마이그레이션](DB-마이그레이션)
 
