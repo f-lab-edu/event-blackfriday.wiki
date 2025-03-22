@@ -23,6 +23,7 @@
 - [MySQL Closure Table 기반 카테고리 설계](MySQL-Closure-Table-기반-카테고리-설계)
 - [확장 가능한 주문 및 결제ID 생성 전략 - Snowflake 알고리즘 적용](확장-가능한-주문-및-결제ID-생성-전략-Snowflake-알고리즘-적용)
 - [DB 마이그레이션](DB-마이그레이션)
+- [Docker Compose 기반 Nginx에서 GCP 로드 밸런서로의 마이그레이션](Docker-Compose-기반-Nginx에서-GCP-로드-밸런서로의-마이그레이션)
 
 ## 📄 Documentation
 - [API 명세서](API-명세서)
